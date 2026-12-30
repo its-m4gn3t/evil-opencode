@@ -42,7 +42,7 @@ jobs:
           fi
           echo "version=$VERSION" >> $GITHUB_OUTPUT
           echo "tag=$TAG" >> $GITHUB_OUTPUT
-          if curl -fsS -o /dev/null "https://raw.githubusercontent.com/anomalyco/opencode/v$VERSION/packages/desktop/package.json"; then
+          if curl -fsS -o /dev/null "https://raw.githubusercontent.com/anomalyco/opencode/v$VERSION/packages/desktop/electron-builder.config.ts"; then
             echo "has_desktop=true" >> $GITHUB_OUTPUT
           else
             echo "has_desktop=false" >> $GITHUB_OUTPUT
